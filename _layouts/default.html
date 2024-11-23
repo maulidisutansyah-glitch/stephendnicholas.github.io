@@ -31,6 +31,9 @@
       <nav>
         <h6>Look me up on</h6>
         <ul>
+          {% if site.bluesky %}
+          <li><a href="https://bsky.app/profile/{{ site.bluesky }}">Bluesky</a></li>
+          {% endif %}
           {% if site.twitter %}
           <li><a href="https://twitter.com/{{ site.twitter }}">Twitter</a></li>
           {% endif %}
